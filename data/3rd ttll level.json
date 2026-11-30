@@ -7,5 +7,15 @@
     "verification": "https://youtu.be/G_7Zme0wXz0?si=62FXPEeY0EAzKK2G",
     "percentToQualify": 47,
     "password": "Free To Copy",
-    "records": []    
+    "records": [
+        {
+
+      "user": "doodledolphin1",
+      "link":"https://youtu.be/VHbbm4c_4w8",
+      "percent": 100,
+      "hz": 60
+
+}
+
+    ]    
 }
