@@ -7,5 +7,14 @@
     "verification": "https://youtu.be/K3r_OcsQ4C8?si=ADjyQtA5I1vfIq_d",
     "percentToQualify": 100,
     "password": "Free To Copy",
-    "records": []
+    "records": [
+        {
+
+      "user": "Davi",
+      "link":"https://youtu.be/FLz3awgd_Iw?is=nOltt8PAl6_xyLNo",
+      "percent": 100,
+      "hz": 120
+
+}
+    ]
 }
