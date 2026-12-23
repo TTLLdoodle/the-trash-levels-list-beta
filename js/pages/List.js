@@ -100,28 +100,7 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
-                        Don't use hacks and cut the fails to the death before completion.
-                    </p>
-                    <p>
-                        Levels but be "bad" in any way
-                    <p>
-                        you can't submit levels that are with a few changes. Unrated, unknown levels don't apply to this rule
-                    </p>
-                    <p>
-                        Don't nerf levels, hiding it is as bad as regular cheating.
-                    </p>
-                    <p>
-                        The recording must also show the player hit the endwall, or the completion will be invalidated.
-                    </p>
-                    <p>
-                        Take the route the verifier took if it affects how hard the level is. (unless if it's a very small swag route)
-                    </p>
-                    <p>
-                        Physics bypass isn't allowed and you can put your fps up to 1440 fps
-
-                    </p>
-                    <p>
-                        Submit levels/records in the discord server
+                        Find the rules in the discord server!
                     </p>
                 </div>
             </div>
