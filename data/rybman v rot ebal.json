@@ -7,5 +7,14 @@
     "verification": "https://www.youtube.com/watch?v=kEJ6ebC6vgQ",
     "percentToQualify": 59,
     "password": "Free To Copy",
-    "records": []
+    "records": [
+        {
+
+      "user": "CyrryGD",
+      "link":"https://youtu.be/ovBinLOSNyY?si=cg6E_f1ExCDNeg5a",
+      "percent": 100,
+      "hz": 120
+
+}
+    ]    
 }
